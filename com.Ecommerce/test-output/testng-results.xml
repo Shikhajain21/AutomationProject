@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[server connected successfully✅]]>
+    </line>
+    <line>
+      <![CDATA[database connected successfully✅]]>
+    </line>
+    <line>
+      <![CDATA[✅ chrome launched sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[✅Browser closed sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[database closed successfully✅]]>
+    </line>
+    <line>
+      <![CDATA[server closed successfully✅]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-20T22:59:19 IST" name="Default suite" finished-at="2025-12-20T22:59:41 IST" duration-ms="21721">
+    <groups>
+    </groups>
+    <test started-at="2025-12-20T22:59:19 IST" name="Default test" finished-at="2025-12-20T22:59:41 IST" duration-ms="21721">
+      <class name="com.Ecommerce.TestScript.EndToEndFlowTest">
+        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.TestScript.EndToEndFlowTest@3a52dba3]" started-at="2025-12-20T22:59:19 IST" name="connectingServer" finished-at="2025-12-20T22:59:19 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server connected successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectingServer -->
+        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.TestScript.EndToEndFlowTest@3a52dba3]" started-at="2025-12-20T22:59:19 IST" name="connectingDatabase" finished-at="2025-12-20T22:59:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database connected successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectingDatabase -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.Ecommerce.TestScript.EndToEndFlowTest@3a52dba3]" started-at="2025-12-20T22:59:19 IST" name="setUp" finished-at="2025-12-20T22:59:25 IST" duration-ms="5834" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[✅ chrome launched sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="endTOEndFlow(java.lang.String,java.lang.String)[pri:0, instance:com.Ecommerce.TestScript.EndToEndFlowTest@3a52dba3]" started-at="2025-12-20T22:59:27 IST" name="endTOEndFlow" data-provider="loginData" finished-at="2025-12-20T22:59:40 IST" duration-ms="13647" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[shikhajain15.sj@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[shikha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTOEndFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.TestScript.EndToEndFlowTest@3a52dba3]" started-at="2025-12-20T22:59:40 IST" name="tearDown" finished-at="2025-12-20T22:59:41 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[✅Browser closed sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="closingDatabase()[pri:0, instance:com.Ecommerce.TestScript.EndToEndFlowTest@3a52dba3]" started-at="2025-12-20T22:59:41 IST" name="closingDatabase" finished-at="2025-12-20T22:59:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database closed successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closingDatabase -->
+        <test-method is-config="true" signature="closingServer()[pri:0, instance:com.Ecommerce.TestScript.EndToEndFlowTest@3a52dba3]" started-at="2025-12-20T22:59:41 IST" name="closingServer" finished-at="2025-12-20T22:59:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server closed successfully✅]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closingServer -->
+      </class> <!-- com.Ecommerce.TestScript.EndToEndFlowTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

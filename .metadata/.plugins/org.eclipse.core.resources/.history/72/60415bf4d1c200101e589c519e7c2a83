@@ -1,0 +1,19 @@
+package com.Ecommerce.GenericLib;
+
+import java.io.FileInputStream;
+import java.util.Properties;
+
+public class FileUtility {
+	FileInputStream file;
+	Properties P;
+
+	public String readDataFromProperty(String filePath, String key) {
+		try {
+			file = new FileInputStram(filePath);
+			P = new Properties();
+			p.load(file);
+		} catch (Exception e) {
+			
+		}
+	}
+}
